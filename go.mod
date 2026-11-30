@@ -6,7 +6,7 @@
 
 module k8s.io/kubernetes
 
-go 1.27.3
+go 1.27.4
 
 toolchain go1.27.4
 
