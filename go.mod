@@ -8,6 +8,8 @@ module k8s.io/kubernetes
 
 go 1.27.3
 
+toolchain go1.27.4
+
 godebug default=go1.25
 
 require (
